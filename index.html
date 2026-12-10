@@ -150,6 +150,7 @@ section:not(.hero) .gan{color:#b8861b}
 #mute.off::after{content:"";position:absolute;left:9px;top:21px;width:28px;height:2px;background:var(--gold2);transform:rotate(-45deg)}
 #mute{box-shadow:0 4px 14px rgba(0,0,0,.4)}
 </style>
+<script>function nx(i,b){var e=['png','jpg','jpeg','JPG','JPEG','webp'],n=+i.dataset.n||0;if(n>=e.length){i.style.display='none';return}i.dataset.n=n+1;i.src=b+'.'+e[n]}</script>
 </head>
 <body class="locked"><div id="garland"><i id="gfill"></i></div><canvas id="fw"></canvas>
 
@@ -164,7 +165,7 @@ section:not(.hero) .gan{color:#b8861b}
   <div class="door l"><div class="top hi">श्री गणेशाय नमः</div></div>
   <div class="door r"><div class="top hi">शुभ विवाह</div></div>
   <button id="seal" aria-label="Open the invitation">
-    <img src="ganesha.png" alt="" onerror="this.style.display='none'">
+    <img src="ganesha.PNG" alt="" onerror="nx(this,'ganesha')">
     <small>Tap to open</small>
   </button>
 </div>
@@ -176,7 +177,7 @@ section:not(.hero) .gan{color:#b8861b}
 <section class="hero"><div class="mandala"></div><div class="toran"></div>
   <div class="ganesh hi">॥ श्री गणेशाय नमः ॥</div>
   <div class="sub">Shri Ganeshaya Namah</div>
-  <div class="ganbox"><img src="ganesha.png" alt="Lord Ganesha" onerror="this.style.display='none'"></div>
+  <div class="ganbox"><img src="ganesha.PNG" alt="Lord Ganesha" onerror="nx(this,'ganesha')"></div>
   <div class="sub">With the blessings of the Almighty, we joyfully invite you to the wedding of</div>
   <h1 class="names disp">Anshuman<span class="and">weds</span>Komal</h1>
   <div class="hnames hi">अंशुमन <span style="color:var(--cream);font-size:.7em">संग</span> कोमल</div>
@@ -237,7 +238,7 @@ section:not(.hero) .gan{color:#b8861b}
 </section>
 
 <section class="close rv">
-  <div class="ganbox"><img src="ganesha.png" alt="Lord Ganesha" onerror="this.style.display='none'"></div>
+  <div class="ganbox"><img src="ganesha.PNG" alt="Lord Ganesha" onerror="nx(this,'ganesha')"></div>
   <p>Your presence will be our greatest blessing.</p>
   <p class="hi">आपकी उपस्थिति ही हमारा सबसे बड़ा आशीर्वाद है।</p>
   <span class="disp">With love, Poddar Parivar</span>
@@ -293,7 +294,7 @@ for(let i=0;i<8;i++)s+=`<path transform="rotate(${i*45+22.5})" d="M0-30C6-38 6-4
 return s+'</svg>'}
 document.querySelectorAll('.mandala').forEach(m=>m.innerHTML=mand()+mand());
 document.querySelector('.toran').innerHTML=Array.from({length:13},(_,i)=>`<i style="--d:${-i*.25}s"></i>`).join('')+'<b>शुभ लाभ</b>';
-document.querySelectorAll('.diyas').forEach(d=>d.innerHTML='<img src="diya.png" alt="" onerror="this.style.display=\'none\'">'.repeat(3));
+document.querySelectorAll('.diyas').forEach(d=>d.innerHTML='<img src="diya.PNG" alt="" onerror="nx(this,\'diya\')">'.repeat(3));
 function drift(){
   if(matchMedia('(prefers-reduced-motion:reduce)').matches||document.hidden)return;
   const p=document.createElement('i'),s=.7+Math.random()*.5,d=18+Math.random()*8;
