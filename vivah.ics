@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Anshuman and Komal//Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:anshuman-komal-vivah-20270128@wedding-invitation
+DTSTAMP:20261210T000000Z
+DTSTART:20270128T133000Z
+DTEND:20270128T183000Z
+SUMMARY:Anshuman weds Komal - Vivah
+LOCATION:Poddar Colony\, Purnia\, Bihar\, India
+DESCRIPTION:Wedding ceremony of Anshuman and Komal. Venue: Poddar Colony\, Purnia\, Bihar. Map: https://maps.app.goo.gl/uhjsNjQTRAZwhpCE8
+URL:https://maps.app.goo.gl/uhjsNjQTRAZwhpCE8
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Anshuman weds Komal - Vivah is tomorrow
+END:VALARM
+END:VEVENT
+END:VCALENDAR
